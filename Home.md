@@ -1,7 +1,6 @@
 
 # Integration and Release Process Guide 
 
-
 ## Table of Content
  [Introduction](#introduction)  
  [**Integration:**](#integration) 
@@ -9,7 +8,6 @@
   - [Table of Content](#table-of-content)
   - [Introduction](#introduction)
   - [Dev \& Release](#dev--release)
-  - [](#)
   - [Merge Dev --\> Release](#merge-dev----release)
     - [Open Dev Project --\> TeamExplorer --\> Source Control Explorer](#open-dev-project----teamexplorer----source-control-explorer)
     - [Select a specific changeset or all changes:](#select-a-specific-changeset-or-all-changes)
@@ -75,9 +73,6 @@ It ensures that all code changes are tracked and can be reviewed, shared, and in
  <a href="Get the latest version">
   <img src="checkin_01.png" width="550" />
 </a>
-
-
-
 
 ## Get Latest Version
 
