@@ -1,77 +1,47 @@
-# Guida alla Gestione dell'Applicazione per Negozi di Ottici
-
-## Tabella dei Contenuti
-- [Introduzione](#introduzione)
-- [Integrazione e Rilascio](#integrazione-e-rilascio)
-- [Gestione dell'Inventario](#gestione-dellinventario)
-- [Gestione delle Vendite](#gestione-delle-vendite)
-- [Gestione dei Clienti](#gestione-dei-clienti)
-- [Gestione delle Promozioni](#gestione-delle-promozioni)
+# IposAir - Applicazione di Gestione per Negozi di Ottica
 
 ## Introduzione
 
-Questa guida fornisce istruzioni dettagliate per la gestione dell'applicazione dedicata ai negozi di ottici. L'applicazione consente la gestione dell'inventario, delle vendite, dei clienti e delle promozioni, offrendo un'efficace soluzione per ottimizzare le operazioni quotidiane del negozio.
+IposAir è una soluzione software avanzata progettata specificamente per la gestione efficace dei negozi di ottica. Con funzionalità versatile e intuitive, IposAir si propone di ottimizzare le operazioni quotidiane, migliorare l'esperienza del cliente e aumentare la redditività complessiva del negozio.
 
-## Integrazione e Rilascio
+## Funzionalità Principali
 
-Il processo di integrazione e rilascio coinvolge la fusione del codice dalla branch di sviluppo alla branch di rilascio, seguito dal deployment dell'applicazione sui server di produzione.
+### Gestione dell'Inventario
 
-### Setup dell'Ambiente di Sviluppo
+- **Tracciamento dettagliato degli articoli**: Registra e monitora ogni articolo nel tuo inventario, inclusi occhiali da sole, montature e lenti a contatto.
+- **Gestione delle scorte**: Monitora le quantità disponibili degli articoli e ricevi avvisi automatici quando gli stock raggiungono determinati livelli minimi.
+- **Ordini automatici**: Imposta automaticamente gli ordini per riassortire gli articoli in base alle preferenze e ai criteri definiti.
 
-Assicurarsi di avere installati Node.js, MongoDB e Angular CLI sul sistema.
+### Gestione Clienti
 
-### Creazione del Progetto
+- **Profili clienti centralizzati**: Mantieni un database completo dei clienti, inclusi dati di contatto, storico degli acquisti e preferenze.
+- **Promozioni personalizzate**: Utilizza i dati dei clienti per offrire promozioni e offerte mirate, migliorando così l'engagement e la fedeltà dei clienti.
 
-Creare un nuovo progetto Angular per il frontend e un'applicazione Node.js per il backend.
+### Punto Vendita
 
-### Gestione del Codice
+- **Elaborazione transazioni veloce**: Effettua rapidamente vendite, resi e scambi con una semplice interfaccia utente.
+- **Gestione degli appuntamenti**: Pianifica appuntamenti per esami della vista e fitting, sincronizzando gli orari disponibili con la disponibilità del personale.
+- **Fatturazione elettronica**: Genera fatture e ricevute elettroniche in conformità con le normative fiscali locali.
 
-Utilizzare un sistema di controllo versione come Git per gestire il codice sorgente in modo collaborativo.
+### Analisi e Reporting
 
-## Gestione dell'Inventario
+- **Report personalizzati**: Accedi a una varietà di report predefiniti o crea report personalizzati per analizzare le performance del negozio.
+- **Analisi delle vendite**: Monitora le tendenze di vendita, identifica i prodotti più venduti e pianifica strategie di marketing in base ai dati raccolti.
+- **Valutazione delle prestazioni del personale**: Valuta le performance dei dipendenti in base alle vendite, agli appuntamenti e al feedback dei clienti.
 
-L'applicazione consente di registrare e monitorare l'inventario dei prodotti disponibili nel negozio di ottici.
+## Vantaggi
 
-### Aggiunta di Nuovi Prodotti
+- **Efficienza operativa**: Ottimizza le operazioni quotidiane del negozio, riducendo i tempi morti e migliorando la produttività complessiva.
+- **Customer experience migliorata**: Offri un servizio personalizzato e mirato, aumentando la soddisfazione del cliente e la fidelizzazione.
+- **Aumento delle entrate**: Utilizza dati e analisi per identificare opportunità di vendita incrociata e up-selling, aumentando così le entrate complessive del negozio.
 
-Per aggiungere un nuovo prodotto all'inventario, accedere all'applicazione, selezionare la sezione di gestione dell'inventario e fare clic su "Aggiungi Prodotto". Compilare il modulo con i dettagli del nuovo prodotto e salvare le modifiche.
+## Requisiti di Sistema
 
-### Modifica e Rimozione di Prodotti Esistenti
+- **Piattaforme supportate**: IposAir è compatibile con macOS Linux.
+- **Requisiti hardware**: Processore dual-core, almeno 4 GB di RAM, spazio su disco sufficiente per l'installazione e una connessione Internet affidabile.
+- **Software aggiuntivi**: Alcuni moduli possono richiedere software aggiuntivo come Adobe Acrobat Reader per la visualizzazione dei report.
 
-Per modificare o rimuovere un prodotto esistente dall'inventario, accedere all'applicazione, trovare il prodotto desiderato nella lista degli articoli e selezionare l'opzione di modifica o rimozione.
+## Contatti e Supporto
 
-## Gestione delle Vendite
+Per ulteriori informazioni su IposAir o per richiedere supporto, contattaci all'indirizzo supporto@iposair.com o visita il nostro sito web all'indirizzo www.iposair.com.
 
-L'applicazione facilita la registrazione delle vendite e la gestione delle transazioni finanziarie.
-
-### Registrazione di una Nuova Vendita
-
-Per registrare una nuova vendita, accedere all'applicazione, selezionare la sezione di gestione delle vendite e fare clic su "Nuova Vendita". Compilare il modulo con i dettagli della vendita, inclusi i prodotti venduti e il cliente, e confermare la transazione.
-
-### Monitoraggio delle Vendite
-
-L'applicazione fornisce strumenti per monitorare le vendite passate, inclusi report e statistiche sui prodotti più venduti e sui guadagni totali.
-
-## Gestione dei Clienti
-
-L'applicazione consente di gestire il database dei clienti e di tenere traccia delle informazioni di contatto e degli acquisti precedenti.
-
-### Aggiunta di Nuovi Clienti
-
-Per aggiungere un nuovo cliente al database, accedere all'applicazione, selezionare la sezione di gestione dei clienti e fare clic su "Aggiungi Cliente". Compilare il modulo con le informazioni del cliente e salvarle nel sistema.
-
-### Modifica e Rimozione di Clienti Esistenti
-
-Per modificare o rimuovere un cliente esistente dal database, accedere all'applicazione, trovare il cliente desiderato nella lista dei contatti e selezionare l'opzione di modifica o rimozione.
-
-## Gestione delle Promozioni
-
-L'applicazione consente di creare e gestire promozioni e sconti sui prodotti disponibili nel negozio di ottici.
-
-### Creazione di Nuove Promozioni
-
-Per creare una nuova promozione, accedere all'applicazione, selezionare la sezione di gestione delle promozioni e fare clic su "Nuova Promozione". Compilare il modulo con i dettagli della promozione, inclusi i prodotti coinvolti e il periodo di validità, e salvarla nel sistema.
-
-### Monitoraggio delle Promozioni
-
-L'applicazione fornisce strumenti per monitorare le promozioni attive e il loro impatto sulle vendite e sui profitti del negozio.
