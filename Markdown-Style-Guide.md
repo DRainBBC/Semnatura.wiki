@@ -41,9 +41,6 @@
 - Use a blank line between paragraphs.
 - Use two spaces at the end of a line for a line break.
 
-##### Others
-xxxx
-
 ##### Miscellaneous
 
 - Keep lines to a reasonable length (typically 80-120 characters).
