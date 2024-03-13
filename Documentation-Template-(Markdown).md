@@ -1,3 +1,4 @@
+````markdown
 # [Project Name] Documentation
 
 ## Table of Contents
