@@ -1,4 +1,6 @@
+![Testo alternativo](https://raw.githubusercontent.com/DRainBBC/header-email/main/IposVisionAirlogo.png)
 # Guida per le funzionalità di IposAir
+
 
 ## Indice
  1. [Introduzione](#introduzione)
