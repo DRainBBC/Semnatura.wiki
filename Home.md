@@ -44,22 +44,15 @@
 ##
 
 
-## Merge Dev --> Release
+# Merge Dev --> Release
 ### Open Dev Project --> TeamExplorer --> Source Control Explorer
 
+![ Branching and merging ](https://raw.githubusercontent.com/DRainBBC/Release-img/main/Branching%20and%20Merging.png)
 
- <a href="Get the latest version">
-  <img src="merge_02.png" width="450" />
-</a>
-
-### Select a specific changeset or all changes:
-
- <a href="Get the latest version">
-  <img src="merge_03.png" width="450" />
-</a>
+![ Merge ](https://raw.githubusercontent.com/DRainBBC/Release-img/main/Merge.png)
 
 
-## Integration
+# Integration
 
 
 
@@ -69,20 +62,14 @@
 The "Check-In from all developers" step involves each developer submitting their code changes to the version control system. 
 It ensures that all code changes are tracked and can be reviewed, shared, and integrated into the main codebase efficiently.
 
-
- <a href="Get the latest version">
-  <img src="checkin_01.png" width="550" />
-</a>
+![Check-In](https://raw.githubusercontent.com/DRainBBC/Release-img/main/Check-In.png)
 
 ## Get Latest Version
 
 Get the latest version: Acces Solution Explorer and go to Project StorEvoSuite ---> right click to Get Latest Version (Recursive)
 
 
- <a href="Get the latest version">
-  <img src="getlatestversion_02.png" width="450" />
-</a>
-
+![Get Latest Version ](https://raw.githubusercontent.com/DRainBBC/Release-img/main/Get%20Latest%20Version.png)
 
 
 ## Build
@@ -100,16 +87,15 @@ In this chapter, you need to integrate release notes into your software document
 
 ## Increment Version - on Backoffice, StorevoShop, HQR
 
-![Go to AssemblyInfo](assemblyInfo_03.png) 
+![ AssemblyInfo ](https://raw.githubusercontent.com/DRainBBC/Release-img/main/AssemblyInfo.cs.png)
 
  **Go to BackOffice(BO) and StoreEvoShop** --> Properties-->AssemblyInfo <br/>
 	<p align=left>	Open and Modify: **AssembleyInfo** in BackOffice **and** StoreEvoShop <br/>
- **Increment the AssemblyVersion** (Example: 1.23.7.4 to 1.23.7.5)
+ 
+**Increment the AssemblyVersion** (Example: 1.23.7.4 to 1.23.7.5)
 
 
- <a href="AssemblyInfo">
-  <img src="version_04.png" width="550" />
-</a>
+![ StoreEvoShop ](https://raw.githubusercontent.com/DRainBBC/Release-img/main/StoreEvoShop.png)
 
  **The assembly version "1.23.7.5" consists of:**
 
@@ -122,8 +108,10 @@ In conclusion, version "1.23.7.5" signifies a major version 1, with 23 minor upd
 ** This step (Step 3) needs to be done only if changes have been made to the database, to the sources in the Project (such as procedures).
 
 ## Database Snapshot
-Check the current version here:<br/>
- ![The current version on HQR](snapshot_01.png) <br/>
+
+Check the current version here:
+ 
+![ Current version ](https://raw.githubusercontent.com/DRainBBC/Release-img/main/Current%20version.png)
 
  Create a new Snapshot Project and put the number of the version : 1.23.7.5 0
 
@@ -132,14 +120,15 @@ Check the current version here:<br/>
 
   After creating the new snapshot, Build the Project.
 
-   ![Copy Snapshot to ](snapshot_02.png)
+   ![ Build Snapshot ](https://raw.githubusercontent.com/DRainBBC/Release-img/main/Build%20Snapshot.png)
    
 
   
 ### Copy to StorevoShop Directory
 
 ---> Delete the last version (Example: "HQR_20230726_1_23_7_4.dacpac ") and after that copy the new ".dacpac" file in StoreEvoShop in ApplicationData. <br/>
-  ![Copy Snapshot to StoreEvoShop Directory](snapshot_copyToStoreEvoShopDirectory.png) <br/>
+  
+   ![ ApplicationData ](https://raw.githubusercontent.com/DRainBBC/Release-img/main/ApplicationData.png)
 
 
 ### Change dacpac File Properties in VS (Build Action)
@@ -149,12 +138,12 @@ Check the current version here:<br/>
 and
 **Copy to Output Directory = "Copy if newer"**
 
-![Snapshot Properties ](Snapshot_properties.png) <br/>
-## Publish
+ ![ Byild Action ](https://raw.githubusercontent.com/DRainBBC/Release-img/main/Build%20Action.png)
 
  **Go to StoreEvoShop Project  ---> Properties ---> Click on Publish**  
  <br/>
- ![Snapshot Properties ](publish_location.png) <br/>
+ 
+ ![Publish](https://raw.githubusercontent.com/DRainBBC/Release-img/main/Publish.png)
 
  Here we need to specify the location to publish the application and the new publish will be created. <br/>
  ### For testing on our local db - Publish Path is: 
@@ -164,11 +153,11 @@ and
  ##	\\10.5.6.114\wwwroot\IPOS\Releases\
 
 
-## Check-In
+# Check-In
 Check-In the project. The purpose of this step is to have all the changes on the project sources.
 This allows for a specific version of the project to be retrieved at a given moment much faster.
 
-## Notify Release Manager
+# Notify Release Manager
  * The next step involves taking over the new version of the application and placing it on the client's server by the technical department.
  The following details must be mentioned: the version number, the client for which the respective version is installed and the path where 
  it is found (if it is in a special folder of the client or another general one). 
