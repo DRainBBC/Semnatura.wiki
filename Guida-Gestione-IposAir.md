@@ -3,10 +3,10 @@
 
 
 ## Indice
- 1. [Introduzione](#introduzione)
- 2. [Funzionalità Principali](#Funzionalità-Principali)
- 3. [Vantaggi](#Vantaggi) 
- 4. [Requisiti di Sistema](#Requisiti-di-Sistema) 
+  1. [Introduzione](#introduzione)
+  2. [Funzionalità Principali](#Funzionalità-Principali)
+  3. [Vantaggi](#Vantaggi) 
+  4. [Requisiti di Sistema](#Requisiti-di-Sistema) 
 
 
 # IposAir - Applicazione di Gestione per Negozi di Ottica
