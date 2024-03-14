@@ -46,5 +46,5 @@ Con funzionalità versatile e intuitive, IposAir si propone di ottimizzare le op
 
 Per ulteriori informazioni su IposAir o per richiedere supporto, contattaci all'indirizzo iposvision@bbctech.it o visita il nostro sito web all'indirizzo www.bbc-tech.iy
 
-[Nome della sottopagina](Lorem Ipsum.md)
+[ Lorem Ipsum ]( Lorem Ipsum.md )
 
