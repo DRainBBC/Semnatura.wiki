@@ -59,7 +59,7 @@ Open Dev Project → TeamExplorer → Source Control Explorer
 ![ Merge ](https://raw.githubusercontent.com/DRainBBC/Release-img/main/Merge.png)
 
 
-#£ Integration
+## Integration
 
 
 ### Check-In from all developers
