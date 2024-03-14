@@ -96,6 +96,7 @@ and collaboration for consistency.(ensure that the documentation remains uniform
 ![ AssemblyInfo ](https://raw.githubusercontent.com/DRainBBC/Release-img/main/AssemblyInfo.cs.png)
 
 **Go to BackOffice (BO) and StoreEvoShop** → Properties → AssemblyInfo  
+
 Open and Modify: **AssembleyInfo** in BackOffice **and** StoreEvoShop  
  
 Increment the AssemblyVersion (Example: 1.23.7.4 to 1.23.7.5)
@@ -133,7 +134,7 @@ After creating the new snapshot, Build the Project.
   
 ### Copy to StorevoShop Directory
 
----> Delete the last version (Example: "HQR_20230726_1_23_7_4.dacpac ") and after that copy the new ".dacpac" file in StoreEvoShop in ApplicationData. <br/>
+→ Delete the last version (Example: ~~HQR_20230726_1_23_7_4.dacpac~~ ") and after that copy the new ".dacpac" file in StoreEvoShop in ApplicationData. <br/>
   
 ![ ApplicationData ](https://raw.githubusercontent.com/DRainBBC/Release-img/main/ApplicationData.png)
 
@@ -145,7 +146,7 @@ After creating the new snapshot, Build the Project.
 ![ Byild Action ](https://raw.githubusercontent.com/DRainBBC/Release-img/main/Build%20Action.png)
 
 
-Go to StoreEvoShop Project  ---> Properties ---> Click on Publish  
+Go to StoreEvoShop Project → Properties → Click on Publish  
  
  
 ![Publish](https://raw.githubusercontent.com/DRainBBC/Release-img/main/Publish.png)
