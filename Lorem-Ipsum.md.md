@@ -44,3 +44,12 @@ Lorem Ipsum è un testo segnaposto utilizzato nel settore della tipografia e del
   And that's a summary content.
 </details>
 
+### Colors
+
+For your PR's pleasure:
+
+`#3285A8`
+
+### Strikethrough
+
+This a sentence. ~~This was a sentence.~~ 
