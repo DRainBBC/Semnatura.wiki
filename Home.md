@@ -134,7 +134,8 @@ After creating the new snapshot, Build the Project.
   
 ### Copy to StorevoShop Directory
 
-→ Delete the last version (Example: ~~HQR_20230726_1_23_7_4.dacpac~~ ") and after that copy the new ".dacpac" file in StoreEvoShop in ApplicationData. <br/>
+**→ Delete the last version (Example: ~~HQR_20230726_1_23_7_4.dacpac~~") and after that copy the new ".dacpac" file in StoreEvoShop in ApplicationData.** <br/>
+
   
 ![ ApplicationData ](https://raw.githubusercontent.com/DRainBBC/Release-img/main/ApplicationData.png)
 
@@ -157,16 +158,16 @@ Here we need to specify the location to publish the application and the new publ
 - For the client environment (test/production): **\\10.5.6.114\wwwroot\IPOS\Releases\**
 
 
-# Check-In
+## Check-In
 
 Check-In the project. The purpose of this step is to have all the changes on the project sources. This allows for a specific version of the project to be retrieved at a given moment much faster.
 
-# Notify Release Manager
+### Notify Release Manager
  - The next step involves taking over the new version of the application and placing it on the client's server by the technical department.
  The following details must be mentioned: the version number, the client for which the respective version is installed and the path where 
  it is found (if it is in a special folder of the client or another general one). 
  - At the same time, it must be mentioned to the technical department and where it must be placed: in the local test environment or in the client's test 
  environment or in certification.
 
-#  Notification with the content of the release.
+###  Notification with the content of the release.
  - After the tests in the local environment have been successfully completed, the technical department notifies the client to put them in their test environment, then in certification and finally in production
