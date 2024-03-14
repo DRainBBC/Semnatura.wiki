@@ -53,3 +53,9 @@ For your PR's pleasure:
 ### Strikethrough
 
 This a sentence. ~~This was a sentence.~~ 
+
+
+```python
+def hello():
+print("Hello, world!")
+```
