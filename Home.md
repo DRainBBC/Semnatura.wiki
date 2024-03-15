@@ -86,12 +86,12 @@ Build the Project to check if there are errors in the code.
 To practically conduct integration testing, first establish a separate test environment resembling the production setup. 
 Then, systematically execute predefined test scenarios, monitoring results and addressing integration issues promptly for a reliable release.
 
-### Integrate Release Notes
+#### Integrate Release Notes
 
 In this chapter, you need to integrate release notes into your software documentation to accurately reflect changes and maintain version control 
 and collaboration for consistency.(ensure that the documentation remains uniform and coherent in terms of style, content, and format)
 
-## Increment Version - on Backoffice, StorevoShop, HQR
+#### Increment Version - on Backoffice, StorevoShop, HQR
 
 ![ AssemblyInfo ](https://raw.githubusercontent.com/DRainBBC/Release-img/main/AssemblyInfo.cs.png)
 
@@ -115,7 +115,7 @@ Increment the AssemblyVersion (Example: 1.23.7.4 to 1.23.7.5)
 
 In conclusion, version "1.23.7.5" signifies a major version 1, with 23 minor updates, 7 bug fixes, and is the 5th build or revision of the 7th patch version. This step (Step 3) needs to be done only if changes have been made to the database, to the sources in the Project (such as procedures).
 
-### Database Snapshot
+#### Database Snapshot
 
 Check the current version here:
  
@@ -124,7 +124,7 @@ Check the current version here:
 Create a new Snapshot Project and put the number of the version : 1.23.7.5 0
 
 
-### Build Snapshot
+#### Build Snapshot
 
 After creating the new snapshot, Build the Project.
 
@@ -132,7 +132,7 @@ After creating the new snapshot, Build the Project.
    
 
   
-### Copy to StorevoShop Directory
+#### Copy to StorevoShop Directory
 
 **→ Delete the last version (Example: ~~HQR_20230726_1_23_7_4.dacpac~~") and after that copy the new ".dacpac" file in StoreEvoShop in ApplicationData.** <br/>
 
@@ -140,7 +140,7 @@ After creating the new snapshot, Build the Project.
 ![ ApplicationData ](https://raw.githubusercontent.com/DRainBBC/Release-img/main/ApplicationData.png)
 
 
-### Change dacpac File Properties in VS (Build Action)
+#### Change dacpac File Properties in VS (Build Action)
 
 **Modify** in Properties on ".dacpac" file: **BuildAction = "Content"** and **Copy to Output Directory = "Copy if newer"**
 
@@ -158,16 +158,16 @@ Here we need to specify the location to publish the application and the new publ
 - For the client environment (test/production): **\\10.5.6.114\wwwroot\IPOS\Releases\**
 
 
-## Check-In
+### Check-In
 
 Check-In the project. The purpose of this step is to have all the changes on the project sources. This allows for a specific version of the project to be retrieved at a given moment much faster.
 
-### Notify Release Manager
+#### Notify Release Manager
  - The next step involves taking over the new version of the application and placing it on the client's server by the technical department.
  The following details must be mentioned: the version number, the client for which the respective version is installed and the path where 
  it is found (if it is in a special folder of the client or another general one). 
  - At the same time, it must be mentioned to the technical department and where it must be placed: in the local test environment or in the client's test 
  environment or in certification.
 
-###  Notification with the content of the release.
+####  Notification with the content of the release.
  - After the tests in the local environment have been successfully completed, the technical department notifies the client to put them in their test environment, then in certification and finally in production
