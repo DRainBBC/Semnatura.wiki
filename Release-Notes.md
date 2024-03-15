@@ -4,7 +4,7 @@
 
 ### New Features
 
-#### POS -> Payment -> E-Receipt
+#### POS → Payment → E-Receipt
 
 - **NewPaymentUserControl:** Added functionality to send the receipt via email to a registered contact with an email.
 - **MainPosForm:** Checking the new parameter StoreSetup PosEReceiptEnabled to enable the new functionality.
@@ -12,7 +12,7 @@
 
 ### New Form
 
-#### BO -> Catalog -> Optical Products
+#### BO → Catalog → Optical Products
 
 **Description:**
 The Optical Products Form allows users to efficiently retrieve information about Frames, Contact Lenses, Pre-assembled Glasses, Accessories, and Ophthalmic Lenses.
@@ -37,7 +37,7 @@ The Optical Products Form allows users to efficiently retrieve information about
 
 ### New Form
 
-#### BO -> Catalog -> Optical Products
+#### BO → Catalog → Optical Products
 
 **Description:**
 The Optical Products Form allows users to efficiently retrieve information about Frames, Contact Lenses, Pre-assembled Glasses, Accessories, and Ophthalmic Lenses.
@@ -64,5 +64,5 @@ The Optical Products Form allows users to efficiently retrieve information about
 - **ApplyNxMEffects:** Renamed to Promo N x M.
 
 #### BO
-- **Facit -FACIT- Error Credit Note for BUONO REGALO + Resources--> 'Voucher manuale':** Resolved error of credit note for Gift Voucher.
+- **Facit - FACIT - Error Credit Note for BUONO REGALO + Resources → 'Voucher manuale':** Resolved error of credit note for Gift Voucher.
 - **BuyerPlan:** Blocking editing as certified (from the list).
