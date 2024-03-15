@@ -62,7 +62,7 @@ Open Dev Project → TeamExplorer → Source Control Explorer
 ## Integration
 
 
-### Check-In from all developers
+#### Check-In from all developers
 
 The "Check-In from all developers" step involves each developer submitting their code changes to the version control system. 
 It ensures that all code changes are tracked and can be reviewed, shared, and integrated into the main codebase efficiently.
@@ -76,12 +76,12 @@ Get the latest version: Access Solution Explorer and go to Project StorEvoSuite 
 ![Get Latest Version ](https://raw.githubusercontent.com/DRainBBC/Release-img/main/Get%20Latest%20Version.png)
 
 
-### Build
+#### Build
 
 Build the Project to check if there are errors in the code.
 
 
-### Integration Test
+#### Integration Test
 
 To practically conduct integration testing, first establish a separate test environment resembling the production setup. 
 Then, systematically execute predefined test scenarios, monitoring results and addressing integration issues promptly for a reliable release.
