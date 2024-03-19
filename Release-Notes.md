@@ -1,6 +1,6 @@
 # Release Notes
 
-## Version 1.23.11.0 - *Date 20/12/2023*
+## Version 1.23.11.0 - ### Date 20/12/2023 ###
 
 ### New Features
 
