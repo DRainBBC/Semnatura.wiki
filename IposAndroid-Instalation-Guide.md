@@ -20,7 +20,7 @@ Finally, click `Yes` as shown in the image below, and the IIS installation will 
 
 ![Editor registro di sistema](https://github.com/DRainBBC/Semnatura/assets/148052708/98157b07-f12c-411d-8c1b-0b0848092145)
 
-To verify if **IIS** is installed, search for "**IIS**" in the menu bar, and the result should appear as illustrated below.
+To verify if IIS is installed, search for "**IIS**" in the menu bar, and the result should appear as illustrated below.
 
 ![IIS](https://github.com/DRainBBC/Semnatura/assets/148052708/6be9205e-cdb0-40b6-9f7e-8d1178ca71c7)
 
@@ -39,7 +39,8 @@ Upon first login, the database will be automatically updated. In the accompanyin
 
 
 #### 1.2.3 Where to Find the Latest Version of Web Services
-The latest version of web services can be accessed in [BBC FTP]. To access this BBC FTP, please use AnyDesk with the address "bbcftp1@ad", and the corresponding password can be found in KeePass at the location -> SB Software -> BBC FTP.
+
+The latest version of web services can be accessed in [BBC FTP]. To access this BBC FTP, please use AnyDesk with the address "bbcftp1@ad", and the corresponding password can be found in KeePass at the location → SB Software → BBC FTP.
 
 ![KeePass](https://github.com/DRainBBC/Semnatura/assets/148052708/3c32f534-20b4-4495-a128-8798f45fb543)
 
