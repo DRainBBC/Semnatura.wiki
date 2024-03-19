@@ -28,7 +28,7 @@ To verify if IIS is installed, search for "**IIS**" in the menu bar, and the res
 
 
 #### 1.2.1 Compatibility Between Web Services and Database (DB)
-The higher version of the web service (WS) ensures compatibility with the features of the previous version of the database (DB). Specifically, a **WS** version with a higher number than the DB version is guaranteed to support all the features presented in the previous version of the database.
+The higher version of the web service (WS) ensures compatibility with the features of the previous version of the database (DB). Specifically, a WS version with a higher number than the DB version is guaranteed to support all the features presented in the previous version of the database.
 
 #### 1.2.2 Compatibility with the Database
 The latest version of the IPOS database is accessible when downloading the latest version of the Ipos application. 
