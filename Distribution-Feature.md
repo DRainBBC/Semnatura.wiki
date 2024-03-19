@@ -24,9 +24,9 @@ After setting the percentages, the user presses the `OK` button, opening the Dis
 
 In the Distributions Form, the user will find two gridviews:
 
-- The ← displays products grouped by family and subfamily, along with the Sum of distributed quantity.
+- The ← grid displays products grouped by family and subfamily, along with the Sum of distributed quantity.
 
-- The → shows quantities for each store for the product selected in the left grid.
+- The → grid shows quantities for each store for the product selected in the left grid.
 
 - The user can manually adjust the quantities for each store in the right grid.
  If the distributed quantity exceeds the initial quantity, the corresponding row in the left grid will be highlighted in red.
