@@ -6,7 +6,7 @@
 
 Download the archive "WebServiceInstaller.7z" from the address http://portal.sbsoftware.ro/ipos/Android/ and extract it to the "C:\BBC" directory of the store. 
 
-Within the extracted directory, please run "MasterInstall Win10,Win8 x64" (x86 for Windows 10, 32-bit ) **WITH ADMINISTRATOR PRIVILEGES**. 
+Within the extracted directory, please run "MasterInstall Win10,Win8 x64" ( x86 for Windows 10, 32-bit ) **WITH ADMINISTRATOR PRIVILEGES**. 
 
 Then, press the `space` key (when your command prompt looks like the one in the image below), and the installation process will begin.
 
