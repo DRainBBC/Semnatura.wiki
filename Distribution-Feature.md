@@ -2,13 +2,18 @@
 
 The **Distribution feature** is an integrated tool within the Incoming Documents Form, providing users with the ability to proportionally distribute certified goods across multiple stores.
 
-### Usage
+![nome](https://github.com/DRainBBC/Semnatura/assets/148052708/5ebdbb6f-061f-4bc4-838e-20362c91f793)
+
+## Usage
 
 Accessing the **Distribution** button at the top of the Incoming Documents Form. 
 
 Selecting the distribution type:
 
 - **Distribution** : Allows the user to select the percentage for each store based on product family.
+
+![nome]()
+
 - **General Distribution** : Distributes all goods proportionally across all stores, regardless of product family.
 
 After setting the percentages, the user presses the `OK` button, opening the Distributions Form.
